@@ -5,11 +5,11 @@
 	(uuid "58d055b2-2a11-4a7b-94c9-26f607bf9ed7")
 	(paper "USLetter")
 	(title_block
-		(rev "2")
+		(rev "2.2")
 		(company "Orlin hobby")
 	)
 	(lib_symbols
-		(symbol "Connector:Conn_01x03_Pin"
+		(symbol "Modules:Header_3x2_RA"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -29,7 +29,7 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x03_Pin"
+			(property "Value" "Header_3x2_RA"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -39,7 +39,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Modules:Header_3x2_RA"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -61,7 +61,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x03, script generated"
+			(property "Description" "Three-row right-angle header, 2 columns, 2.54 mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -93,7 +93,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(property "ki_fp_filters" "Modules:Header*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -104,7 +104,7 @@
 					)
 				)
 			)
-			(symbol "Conn_01x03_Pin_1_1"
+			(symbol "Header_3x2_RA_1_1"
 				(rectangle
 					(start 0.8636 2.667)
 					(end 0 2.413)
@@ -221,6 +221,606 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+			(symbol "Header_3x2_RA_2_1"
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Modules:Header_3x3_RA"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Header_3x3_RA"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Modules:Header_3x3_RA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Three-row right-angle header, 3 columns, 2.54 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Modules:Header*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Header_3x3_RA_1_1"
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+			(symbol "Header_3x3_RA_2_1"
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+			(symbol "Header_3x3_RA_3_1"
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -754,9 +1354,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
+		(lib_id "Modules:Header_3x3_RA")
 		(at 229.87 53.34 180)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -764,7 +1364,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d463e57-901d-44b1-b627-57780d88235b")
-		(property "Reference" "J3"
+		(property "Reference" "J1"
 			(at 232.918 51.562 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -775,7 +1375,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Bottom ESC"
+		(property "Value" "ESC"
 			(at 231.14 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -786,7 +1386,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+		(property "Footprint" "Modules:Header_3x3_RA"
 			(at 229.87 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -808,7 +1408,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
+		(property "Description" "Three-row right-angle header, 3 columns, 2.54 mm"
 			(at 229.87 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -819,26 +1419,26 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "7"
 			(uuid "a7bd571f-14c6-4452-af73-27374da72529")
 		)
-		(pin "3"
+		(pin "9"
 			(uuid "6ad6bb95-8030-4e17-9e0a-91124b9b9ce1")
 		)
-		(pin "2"
+		(pin "8"
 			(uuid "d4388d64-c496-44cf-b270-7d3f74ef790c")
 		)
 		(instances
 			(project "ping-pong-pcb"
 				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7"
-					(reference "J3")
-					(unit 1)
+					(reference "J1")
+					(unit 3)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
+		(lib_id "Modules:Header_3x2_RA")
 		(at 229.87 68.58 180)
 		(unit 1)
 		(body_style 1)
@@ -859,7 +1459,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PITCH"
+		(property "Value" "Servo"
 			(at 231.14 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -870,7 +1470,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal"
+		(property "Footprint" "Modules:Header_3x2_RA"
 			(at 229.87 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -892,7 +1492,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
+		(property "Description" "Three-row right-angle header, 2 columns, 2.54 mm"
 			(at 229.87 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -922,9 +1522,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
+		(lib_id "Modules:Header_3x3_RA")
 		(at 229.87 39.37 180)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -932,7 +1532,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad5a61ac-50ee-47e2-8f03-253a9c3b5e32")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 232.918 37.592 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -943,7 +1543,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Right ESC"
+		(property "Value" "ESC"
 			(at 231.14 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -954,7 +1554,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+		(property "Footprint" "Modules:Header_3x3_RA"
 			(at 229.87 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -976,7 +1576,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
+		(property "Description" "Three-row right-angle header, 3 columns, 2.54 mm"
 			(at 229.87 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -987,28 +1587,28 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "4"
 			(uuid "823615b3-9198-42d1-9fa3-28ccbfe30d3f")
 		)
-		(pin "3"
+		(pin "6"
 			(uuid "317aba1b-36da-435e-a27c-495b720f322a")
 		)
-		(pin "2"
+		(pin "5"
 			(uuid "93fd013d-0079-418b-be7d-076bbe23638c")
 		)
 		(instances
 			(project "ping-pong-pcb"
 				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7"
-					(reference "J2")
-					(unit 1)
+					(reference "J1")
+					(unit 2)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
+		(lib_id "Modules:Header_3x2_RA")
 		(at 229.87 85.09 180)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1016,7 +1616,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b8539063-d25f-446c-a1d5-a9b3817b6995")
-		(property "Reference" "J5"
+		(property "Reference" "J4"
 			(at 232.918 83.312 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1027,7 +1627,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "YAW"
+		(property "Value" "Servo"
 			(at 231.14 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1038,7 +1638,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal"
+		(property "Footprint" "Modules:Header_3x2_RA"
 			(at 229.87 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1060,7 +1660,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
+		(property "Description" "Three-row right-angle header, 2 columns, 2.54 mm"
 			(at 229.87 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1071,20 +1671,20 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "4"
 			(uuid "72ab6b32-c2b6-490a-9d31-4e89af9cdec6")
 		)
-		(pin "3"
+		(pin "6"
 			(uuid "b740c634-2f6d-431d-9118-4903218f8a6b")
 		)
-		(pin "2"
+		(pin "5"
 			(uuid "b39d27ea-bb1f-4812-9d03-2d37bf164940")
 		)
 		(instances
 			(project "ping-pong-pcb"
 				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7"
-					(reference "J5")
-					(unit 1)
+					(reference "J4")
+					(unit 2)
 				)
 			)
 		)
@@ -1167,7 +1767,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
+		(lib_id "Modules:Header_3x3_RA")
 		(at 231.14 25.4 180)
 		(unit 1)
 		(body_style 1)
@@ -1188,7 +1788,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Left ESC"
+		(property "Value" "ESC"
 			(at 232.41 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1199,7 +1799,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+		(property "Footprint" "Modules:Header_3x3_RA"
 			(at 231.14 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -1221,7 +1821,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
+		(property "Description" "Three-row right-angle header, 3 columns, 2.54 mm"
 			(at 231.14 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -1737,5 +2337,6 @@
 			(page "1")
 		)
 	)
+	(text "J1   A  Left    B  Right    C  Bottom     /     J4   A  Pitch    B  Yaw" (exclude_from_sim no)(at 183 110 0)(effects(font(size 1.2 1.2))(justify left))(uuid "56b8c8a2-4161-45bf-9d7f-c6e52d733b79"))
 	(embedded_fonts no)
 )
