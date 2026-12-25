@@ -5,7 +5,7 @@
 	(uuid "f9e20472-4174-4c37-b952-1ce9a6a6c4b0")
 	(paper "USLetter")
 	(title_block
-		(rev "2")
+		(rev "2.2")
 		(company "Orlin hobby")
 	)
 	(lib_symbols
@@ -1750,7 +1750,7 @@
 		)
 		(uuid "8f3942f6-91f3-44b3-85c3-c0d2a3bf4e87")
 	)
-	(text "5V=1.25V×(1+ 240Ω / R2)\nR2 = 720Ω\n\nMIN load --> 3mA\nTarget 10mA @ 5V"
+	(text "5V=1.25V×(1+ R2 / 240Ω)\nR2 = 720Ω\n\nMIN load --> 3mA\nTarget 10mA @ 5V"
 		(exclude_from_sim no)
 		(at 236.728 90.932 0)
 		(effects
@@ -1761,7 +1761,7 @@
 		)
 		(uuid "970ff78e-6a62-4514-bc44-2772b65ab2b2")
 	)
-	(text "5V=1.25V×(1+ 240Ω / R2)\nR2 = 720Ω\n\nMIN load --> 3mA\nTarget 10mA @ 5V"
+	(text "5V=1.25V×(1+ R2 / 240Ω)\nR2 = 720Ω\n\nMIN load --> 3mA\nTarget 10mA @ 5V"
 		(exclude_from_sim no)
 		(at 235.458 40.132 0)
 		(effects
@@ -1771,17 +1771,6 @@
 			(justify left)
 		)
 		(uuid "dc7344bf-646e-4884-a020-edb8949fd957")
-	)
-	(text "todo:\n"
-		(exclude_from_sim no)
-		(at 18.034 145.796 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-			)
-			(justify left)
-		)
-		(uuid "ed114aa8-a8a6-4e62-87fa-15b46c76be64")
 	)
 	(junction
 		(at 208.28 39.37)
@@ -2553,7 +2542,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 220.98 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -3280,7 +3269,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 53.34 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -3783,7 +3772,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 87.63 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -3863,7 +3852,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal"
 			(at 31.75 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4745,7 +4734,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "Fuse:Fuse_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
 			(at 46.99 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5227,7 +5216,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 219.71 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -5986,4 +5975,972 @@
 			)
 		)
 	)
+	(label "VservoPITCH" (at 208.28 39.37 0)(effects(font(size 1.1 1.1))(justify left bottom))(uuid "a3e6dc7d-0dad-404e-87f9-dc2b0c5dc350"))
+	(label "VservoYAW" (at 209.55 90.17 0)(effects(font(size 1.1 1.1))(justify left bottom))(uuid "1c47709d-56b9-4e05-b197-e450ac8df5fa"))
+	(label "REG_IN" (at 41.91 92.71 0)(effects(font(size 1.1 1.1))(justify left bottom))(uuid "f107767c-001c-4e9d-b3a3-ff755bc0e777"))
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 44.45 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "9ae9272d-97b3-4b2b-946d-31f4f782f675")
+		(property "Reference" "C11"
+			(at 46.736 138.938 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "OPT"
+			(at 47.244 141.224 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+			(at 44.45 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 44.45 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f1c3c87a-9d86-4737-84bf-ab87bddf8715")
+		)
+		(pin "1"
+			(uuid "231dd19a-782e-44cc-a621-a7c55bec64e9")
+		)
+		(instances
+			(project "ping-pong-pcb"
+				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/05847e2c-6f66-438c-a6a7-fb786d5bc6be"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 44.45 138.43) (xy 44.45 133.35)) (stroke (width 0) (type default)) (uuid "e70b9594-d49a-4d4f-9974-6abf22bfb8ea"))
+	(wire (pts (xy 44.45 143.51) (xy 44.45 148.59)) (stroke (width 0) (type default)) (uuid "ebeebcc4-cf99-447f-a335-02cd3eb52597"))
+	(symbol
+		(lib_id "power:GND")
+		(at 44.45 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e89ffef9-1b0e-4f15-9879-15778e7811e4")
+		(property "Reference" "#PWR0211"
+			(at 44.45 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 44.45 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 44.45 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d7762024-67f7-4020-99d3-48acdef7aea0")
+		)
+		(instances
+			(project "ping-pong-pcb"
+				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/05847e2c-6f66-438c-a6a7-fb786d5bc6be"
+					(reference "#PWR0211")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Vdrive")
+		(at 44.45 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "507813f6-cea5-4598-9aff-c9511e09d876")
+		(property "Reference" "#PWR0311"
+			(at 44.45 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Vdrive"
+			(at 44.45 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Vdrive\""
+			(at 44.45 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "49a80f78-43da-4657-8095-31cbdb41dfaa")
+		)
+		(instances
+			(project "ping-pong-pcb"
+				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/05847e2c-6f66-438c-a6a7-fb786d5bc6be"
+					(reference "#PWR0311")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 76.2 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "3484fbf3-6e56-488e-a604-4abd791dd2fc")
+		(property "Reference" "C12"
+			(at 78.486 138.938 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "OPT"
+			(at 78.994 141.224 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+			(at 76.2 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 76.2 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "127e12a1-d6bb-4d76-9c04-ddcff72452e8")
+		)
+		(pin "1"
+			(uuid "143858d3-0c3b-4f32-a0e6-b40da7bc5948")
+		)
+		(instances
+			(project "ping-pong-pcb"
+				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/05847e2c-6f66-438c-a6a7-fb786d5bc6be"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 76.2 138.43) (xy 76.2 133.35)) (stroke (width 0) (type default)) (uuid "83700b90-8894-4870-bc57-185bae41d4ff"))
+	(wire (pts (xy 76.2 143.51) (xy 76.2 148.59)) (stroke (width 0) (type default)) (uuid "688a2a2a-47f9-4a98-a4dd-070ef40f98ad"))
+	(symbol
+		(lib_id "power:GND")
+		(at 76.2 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cbab9708-0ace-4cfd-b39c-72bfc826b905")
+		(property "Reference" "#PWR0212"
+			(at 76.2 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 76.2 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6fd9709a-c777-433f-a72f-d96a0b46d931")
+		)
+		(instances
+			(project "ping-pong-pcb"
+				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/05847e2c-6f66-438c-a6a7-fb786d5bc6be"
+					(reference "#PWR0212")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 76.2 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e7c09ca-1223-4394-807b-31ec5e00808e")
+		(property "Reference" "#PWR0312"
+			(at 76.2 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 76.2 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 76.2 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d32f250-34da-4552-a7c5-84134681f264")
+		)
+		(instances
+			(project "ping-pong-pcb"
+				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/05847e2c-6f66-438c-a6a7-fb786d5bc6be"
+					(reference "#PWR0312")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 107.95 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "8df0fffb-3402-44f8-82e6-cd53a69e652c")
+		(property "Reference" "C13"
+			(at 110.236 138.938 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "OPT"
+			(at 110.744 141.224 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+			(at 107.95 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 107.95 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e39b1a4a-58ba-4754-b82b-a4294073a2fa")
+		)
+		(pin "1"
+			(uuid "e66a1655-bed2-4515-a81f-8b39d8bc86ae")
+		)
+		(instances
+			(project "ping-pong-pcb"
+				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/05847e2c-6f66-438c-a6a7-fb786d5bc6be"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 107.95 138.43) (xy 107.95 133.35)) (stroke (width 0) (type default)) (uuid "7c50cf98-997f-4ee8-a4a2-d7065095810b"))
+	(wire (pts (xy 107.95 143.51) (xy 107.95 148.59)) (stroke (width 0) (type default)) (uuid "349c3a79-3278-47f3-9e35-bb78d2f2478a"))
+	(symbol
+		(lib_id "power:GND")
+		(at 107.95 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a9fb280c-1473-4954-8b3a-b920a9e71ebb")
+		(property "Reference" "#PWR0213"
+			(at 107.95 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 107.95 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 107.95 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "16175463-4c88-4fc4-9530-4366fc0547ce")
+		)
+		(instances
+			(project "ping-pong-pcb"
+				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/05847e2c-6f66-438c-a6a7-fb786d5bc6be"
+					(reference "#PWR0213")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "VservoPITCH" (at 107.95 133.35 0)(effects(font(size 1.1 1.1))(justify left bottom))(uuid "c6d933c5-e8fd-4ec0-b227-d505eec07640"))
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 139.7 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "2664c339-0be4-44f8-ab28-7589ee5b2e40")
+		(property "Reference" "C14"
+			(at 141.986 138.938 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "OPT"
+			(at 142.494 141.224 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+			(at 139.7 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 139.7 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ca8fabfc-2785-414f-95b6-cbe616d3bb1c")
+		)
+		(pin "1"
+			(uuid "9bd3b4e6-7394-43b8-95ee-b978a2ada4ed")
+		)
+		(instances
+			(project "ping-pong-pcb"
+				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/05847e2c-6f66-438c-a6a7-fb786d5bc6be"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 139.7 138.43) (xy 139.7 133.35)) (stroke (width 0) (type default)) (uuid "71128011-9f6b-47d9-85db-b886e4f1a27b"))
+	(wire (pts (xy 139.7 143.51) (xy 139.7 148.59)) (stroke (width 0) (type default)) (uuid "3e636533-7570-4f5b-ae02-c82938e63cce"))
+	(symbol
+		(lib_id "power:GND")
+		(at 139.7 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c56fcce7-3684-4e3d-ad9a-c3f26e7995f8")
+		(property "Reference" "#PWR0214"
+			(at 139.7 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 139.7 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 139.7 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d87abd21-1cba-4d82-879e-85a8ea793bfa")
+		)
+		(instances
+			(project "ping-pong-pcb"
+				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/05847e2c-6f66-438c-a6a7-fb786d5bc6be"
+					(reference "#PWR0214")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "VservoYAW" (at 139.7 133.35 0)(effects(font(size 1.1 1.1))(justify left bottom))(uuid "a4add364-1036-444e-8115-5e3e0e1a7729"))
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 171.45 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "bbd763ef-b84c-4837-81fa-7466604b4f21")
+		(property "Reference" "C15"
+			(at 173.736 138.938 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "OPT"
+			(at 174.244 141.224 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+			(at 171.45 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 171.45 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "822c2122-cdc4-494a-9579-05c21c000b73")
+		)
+		(pin "1"
+			(uuid "bb3e872f-d577-4b35-9200-e377b38a6551")
+		)
+		(instances
+			(project "ping-pong-pcb"
+				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/05847e2c-6f66-438c-a6a7-fb786d5bc6be"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 171.45 138.43) (xy 171.45 133.35)) (stroke (width 0) (type default)) (uuid "2abd55b8-d7b9-469d-80b5-0657af87ca52"))
+	(wire (pts (xy 171.45 143.51) (xy 171.45 148.59)) (stroke (width 0) (type default)) (uuid "8b646e71-2245-4230-ae7b-3ddf57785c01"))
+	(symbol
+		(lib_id "power:GND")
+		(at 171.45 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "099b93f8-8900-4917-8322-6ad4c0c4b43c")
+		(property "Reference" "#PWR0215"
+			(at 171.45 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 171.45 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 171.45 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ba01f5bf-8336-496e-a11c-107228751085")
+		)
+		(instances
+			(project "ping-pong-pcb"
+				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/05847e2c-6f66-438c-a6a7-fb786d5bc6be"
+					(reference "#PWR0215")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "REG_IN" (at 171.45 133.35 0)(effects(font(size 1.1 1.1))(justify left bottom))(uuid "283388e8-6d98-4b0c-aa2f-ff1a479fee68"))
+	(text "Optional filter pads  /  pin 1 positive, pin 2 GND" (exclude_from_sim no) (at 40 121 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0ffd2a50-4c3f-41d4-ae04-aa7aa3f36084"))
 )

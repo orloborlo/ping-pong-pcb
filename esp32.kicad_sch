@@ -5,7 +5,7 @@
 	(uuid "3359e81f-c011-4a92-8c02-49d1e7cd4215")
 	(paper "USLetter")
 	(title_block
-		(rev "2")
+		(rev "2.2")
 		(company "Orlin hobby")
 	)
 	(lib_symbols
