@@ -788,7 +788,7 @@
 			)
 		)
 	)
-	(footprint "ESP32-DEVKITC-32D:MODULE_ESP32-DEVKITC-32D"
+	(footprint "Modules:Freenove_ESP32_WROOM_40P"
 		(layer "F.Cu")
 		(uuid "0389b437-7d88-4ef7-9a86-d72241a1fd35")
 		(at 105.1 73.76)
@@ -826,7 +826,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ESP"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1021,7 +1021,7 @@
 				)
 			)
 		)
-		(attr through_hole dnp)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -13.95 -27.15)
@@ -9218,7 +9218,7 @@
 			)
 		)
 	)
-	(footprint "TMC2209_SILENTSTEPSTICK:MODULE_TMC2209_SILENTSTEPSTICK"
+	(footprint "Modules:TMC2209_SILENTSTEPSTICK"
 		(layer "F.Cu")
 		(uuid "bf12809e-8954-4687-9ec9-ac2525bacdc6")
 		(at 192.7 84.5)
@@ -9256,7 +9256,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "TMC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9435,7 +9435,7 @@
 				)
 			)
 		)
-		(attr through_hole dnp)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.62 -10.16)

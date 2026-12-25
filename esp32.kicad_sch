@@ -3131,7 +3131,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "ESP"
 			(at 78.74 62.23 0)
 			(hide yes)
 			(show_name no)

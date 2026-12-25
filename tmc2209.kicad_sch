@@ -2994,7 +2994,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "TMC"
 			(at 82.296 101.092 0)
 			(hide yes)
 			(show_name no)
