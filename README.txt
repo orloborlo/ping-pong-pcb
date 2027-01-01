@@ -1,47 +1,55 @@
-PING PONG   /   REV 2.2   /   12 V
-Extract the entire folder separately and open ping-pong-pcb.kicad_pro in KiCad 10.
-Keep Modules.pretty, Modules.kicad_sym and both library tables with the project.
-PCB-top.png shows the bare board. See Rev2.2-Schematic.pdf and Parts.csv for assembly.
-This is a routed prototype for review. No hardware or thermal testing has been performed.
+PING PONG  /  REV 2.3 ROUTED PCB AND SCHEMATIC  /  KiCad 10
+Extract in a separate folder and open ping-pong-pcb.kicad_pro.
+Keep the local libraries and library tables with the project.
+The top view is a bare board preview. Two copper layers, top components only.
+Retained USB access, edge connectors, antenna keepout and mounting locations.
+Check generic J1/J4 right-angle header dimensions and orientation with the
+actual plugs and verify the module pin mapping and USB clearance before build.
+Review the prototype UART rework and firmware motor-current setting before use.
 
-MECHANICAL
-100 x 60 mm, two copper layers, top-side assembly. Keep the antenna area clear.
-M3 mounting holes, 3.2 mm NPTH. Centres in mm from top left, X right and Y down
-(4,4)  (96,4)  (96,56)  (5,43.5). The lower left hole is offset for IR clearance.
-Check actual module, USB cable, fastener, plug and connector clearances on a 1:1 print.
+Board dimensions in mm
+100 x 60 outline, 1.6 nominal thickness. Four 3.20 non-plated mounting holes.
+Hole centres from upper left, X right, Y down
+(4,4)   (96,4)   (96,56)   (5,43.5)
 
-CABLE EDGE   /   TOP VIEW   /   USB TOWARD YOU
-Left to right
-J11   IR counter    3 signal GPIO13 | 2 3.3 V | 1 ground
-U1    ESP32 USB
-J1    ESC           Left GPIO23 | Right GPIO22 | Bottom GPIO21
-J4    Servo         Pitch GPIO19 | Yaw GPIO18
-J8    Stepper       A2 | A1 | B1 | B2     JST XH 2.50 mm
-J10   Supply        1 positive 12 V | 2 ground    5 mm pitch
+Geometry                         Design rule     Layout minimum
+Copper gap, different nets       0.20            0.2286
+Copper to board edge             0.50            0.5005
+Hole to unrelated copper         0.25            0.2505
+Hole edge to hole edge           0.25            0.6698
+Through drill                    0.30            0.35 via, 0.80 component
+Narrowest track                                  0.25
 
-J1 combines the former J1/J2/J3. J4 combines J4/J5.
-Both use generic 2.54 mm pitch right-angle headers with three rows.
-Each column takes one plug. Ground is closest to the edge, signal farthest away.
-J1 ground 1/4/7, unconnected 2/5/8, signal 3/6/9.
-J4 ground 1/4, separate regulated outputs 2/5, signal 3/6.
-Check the actual header drawings for 1 mm drill compatibility, row order, bend,
-body depth and simultaneous plug fit before ordering. Verify cable polarity.
+Layout gaps are KiCad DRC readings from tightened checks on a separate
+copy with the existing filled copper. These are nominal CAD dimensions.
+Via diameter 0.75, drill 0.35. No blind vias or microvias.
+The attached DRC report uses project settings with zone refill and schematic
+parity enabled. It lists disabled checks. No production tolerances assumed.
 
-OPTIONAL FILTER CAPACITORS   /   LEAVE EMPTY BY DEFAULT
-C11 fused 12 V, 8 mm diameter, 3.5 mm pitch.
-C12 logic 5 V, C13 pitch, C14 yaw, C15 U5 input after D3, C16 3.3 V.
-C12 through C16 use 6.3 mm diameter, 2.5 mm pitch. Pin 1 positive, pin 2 ground.
-Select capacitance and voltage ratings for each rail before populating.
+Power sheet
+F1 feeds D6 (SMBJ15CA bidirectional TVS to GND) and Q1 drain. Q1 source
+feeds Vdrive. IRF4905 tab is live on the fused input. Keep it isolated.
+D7 clamps gate to source, cathode on source. R22 pulls gate to GND.
+Place D6 near J10/F1 with a short ground return. Protection applies to the
+12 V input only. USB power and external signal backfeed are unchanged.
+C11 220 uF 25 V at U2 VM. C13 and C14 220 uF 10 V on pitch and yaw.
+Fit all three, pin 1 positive. Confirm can diameter, height, lead pitch,
+ESR and ripple rating. C12, C15 and C16 remain optional.
 
-BEFORE BUILD AND POWER-UP
-Select F1 rating and verify the 1812 fuse, copper and connector current capacities
-against combined loads and startup current. Check LM350 and L7805 dissipation
-at peak and sustained loads. No dedicated heat sink space has been reserved.
-Verify TMC2209 orientation (EN upper right), UART wiring against the prototype
-rework, and firmware GPIO mapping. Review the 2600 mA RMS firmware request
-and 0.11 ohm sense resistor setting against the actual module and motor.
-Firmware is unchanged and is outside this package.
+Root sheet
+R13..R15 100 ohm series on left, right and bottom ESC signals respectively.
+R18..R20 10 kohm to ground on the ESC side. R16/R17 100 ohm series on
+pitch/yaw. Place series resistors close to U1. Connector pinouts unchanged.
 
-CHECKS
-Rev2.2-DRC.rpt includes schematic parity. Rev2.2-ERC.rpt records 20 existing
-capacitor and LED symbol library warnings. See both reports for excluded checks.
+ESP32 sheet
+J11 pin 3 to R21 1 kohm then GPIO13. C17 4.7 nF from GPIO13 to ground.
+Place C17 near U1. Assumes 3.3 V driven output. For open collector verify
+pull-up and rise time. Measure the shortest valid pulse and noise at GPIO13.
+
+Review before build
+F1 rating remains unspecified. Select for measured inrush, operating loads,
+wire and trace capacity and fault clearing. Verify surge clamp voltage against
+all rail limits including C11, Q1 temperature and regulator behavior under load.
+Values are design starting points. Hardware behavior has not been tested.
+KiCad ERC passed with project settings. Cached LED and capacitor symbols
+were refreshed. Checked 160 original and 29 added pins against intended changes.

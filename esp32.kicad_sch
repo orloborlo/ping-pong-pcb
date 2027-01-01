@@ -5,7 +5,7 @@
 	(uuid "3359e81f-c011-4a92-8c02-49d1e7cd4215")
 	(paper "USLetter")
 	(title_block
-		(rev "2.2")
+		(rev "2.3")
 		(company "Orlin hobby")
 	)
 	(lib_symbols
@@ -289,7 +289,7 @@
 				)
 			)
 			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 0 0)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -339,7 +339,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -1924,6 +1924,17 @@
 		)
 		(uuid "612f73eb-638d-4792-9f07-b306b44d03b8")
 	)
+	(text "IR input filter   /   4.7 us nominal"
+		(exclude_from_sim no)
+		(at 180 103 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "8bc9498e-1dc7-440d-952a-ee7c83c26501")
+	)
 	(text "see Note 1"
 		(exclude_from_sim no)
 		(at 110.49 67.564 0)
@@ -1979,6 +1990,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6eaee45a-4652-4cbd-8ee9-d61ff2b997b7")
+	)
+	(junction
+		(at 208.28 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8273fb31-23f7-48a7-98c8-8165fca36db5")
 	)
 	(junction
 		(at 134.62 71.12)
@@ -2192,6 +2209,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 111.76) (xy 208.28 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d8f98ea-b47f-41d6-b02e-fcc7180134ca")
+	)
+	(wire
+		(pts
 			(xy 99.06 44.45) (xy 106.68 44.45)
 		)
 		(stroke
@@ -2259,6 +2286,16 @@
 			(type default)
 		)
 		(uuid "761b6954-1b5f-4833-b6bd-e3d39ba5c543")
+	)
+	(wire
+		(pts
+			(xy 200.66 111.76) (xy 208.28 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85ae1dd9-9ee9-4c07-bfc0-2c5cb79e0417")
 	)
 	(wire
 		(pts
@@ -2342,6 +2379,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 111.76) (xy 195.58 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0b83eee-dc67-4a0d-ab91-aabeb9b49eda")
+	)
+	(wire
+		(pts
 			(xy 101.6 39.37) (xy 101.6 30.48)
 		)
 		(stroke
@@ -2412,6 +2459,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 111.76) (xy 226.06 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4875f65-06ea-44a8-b1e4-a5df252646c3")
+	)
+	(wire
+		(pts
 			(xy 53.34 87.63) (xy 53.34 90.17)
 		)
 		(stroke
@@ -2470,7 +2527,27 @@
 		)
 		(uuid "0d3d41ab-7cc6-4c0a-b1b7-c4700c672e09")
 	)
+	(label "IR_RAW"
+		(at 182.88 111.76 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left bottom)
+		)
+		(uuid "3fb68edc-1066-4f36-bd7e-fb41c723b72c")
+	)
 	(label "IR_GPIO13"
+		(at 226.06 111.76 180)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify right bottom)
+		)
+		(uuid "70311ff7-bd4a-405b-9399-5973e6f8ee68")
+	)
+	(label "IR_RAW"
 		(at 190.5 66.04 0)
 		(effects
 			(font
@@ -2998,6 +3075,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 208.28 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35e13213-64e4-4011-ac99-6063c9ecc69c")
+		(property "Reference" "C17"
+			(at 211.38 118.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.07 1.07)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7n"
+			(at 211.38 120.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.07 1.07)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 211.38 122.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.07 1.07)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "573955a2-0ea1-44bc-ac1b-5646020d3b91")
+		)
+		(pin "2"
+			(uuid "2dbae629-ea72-4f44-a9d6-83095078b5d7")
+		)
+		(instances
+			(project "ping-pong-pcb"
+				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/d3e5ee38-bb0f-4cc8-8a5f-e5b257b41dc9"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 29.21 72.39 270)
 		(unit 1)
@@ -3071,6 +3228,84 @@
 			(project "ping-pong-pcb"
 				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/d3e5ee38-bb0f-4cc8-8a5f-e5b257b41dc9"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 208.28 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4b824229-7021-4d5e-b093-da5056c4c64c")
+		(property "Reference" "#PWR0503"
+			(at 208.28 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 208.28 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 208.28 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a81c2fa6-8274-4ea0-ab66-ea0be837b950")
+		)
+		(instances
+			(project "ping-pong-pcb"
+				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/d3e5ee38-bb0f-4cc8-8a5f-e5b257b41dc9"
+					(reference "#PWR0503")
 					(unit 1)
 				)
 			)
@@ -3893,6 +4128,83 @@
 			(project "ping-pong-pcb"
 				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/d3e5ee38-bb0f-4cc8-8a5f-e5b257b41dc9"
 					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 198.12 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e04e1d38-b12d-48bf-86aa-d3385a0a6e4d")
+		(property "Reference" "R21"
+			(at 198.12 107.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.07 1.07)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 198.12 109.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.07 1.07)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 198.12 111.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.07 1.07)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 198.12 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1cddc1c-4788-4089-bdc5-185dd24f7e39")
+		)
+		(pin "2"
+			(uuid "bc16b307-d774-4a72-89f9-18ff63f56dc5")
+		)
+		(instances
+			(project "ping-pong-pcb"
+				(path "/58d055b2-2a11-4a7b-94c9-26f607bf9ed7/d3e5ee38-bb0f-4cc8-8a5f-e5b257b41dc9"
+					(reference "R21")
 					(unit 1)
 				)
 			)
